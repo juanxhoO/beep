@@ -1,0 +1,16 @@
+# Rust & Tauri build artifacts
+target/
+**/target/
+
+# Frontend dependencies & builds
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
